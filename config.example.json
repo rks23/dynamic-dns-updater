@@ -1,0 +1,10 @@
+{
+  "api_key": "api_key",
+  "domains": [
+    {
+      "dnsId": 1,
+      "name": "mydomain.domain.com"
+    }
+  ],
+  "log_file": "ddns_update.log"
+}
